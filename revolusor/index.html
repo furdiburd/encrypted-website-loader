@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Revolusör - A forradalmi mobil sörhűtő</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="overlay" class="overlay"></div>
+  <!--
+  <div class="limited-offer">
+    🔥 Korlátozott idejű ajánlat! Most 20% kedvezmény minden új előfizetésből! - Már csak&nbsp; <span id="countdown-timer"></span>&nbsp;ideig!
+    <a href="purchase.html" class="buy-now-btn ms-3">Buy Now!</a>
+  </div>
+  -->
+  <a class="limited-offer" href="purchase.html">
+    🔥 Korlátozott idejű ajánlat! Most 20% kedvezmény minden új előfizetésből! - Már csak&nbsp; <span id="countdown-timer"></span>&nbsp;ideig!
+  </a>
+
+  <div id="cookie-notice" class="cookie-notice">
+    <h3>Süti értesítés</h3>
+    <p>Sütiket használunk, hogy jobbá tegyük a sörélményt!</p>
+    <div class="button-container">
+      <button id="accept-cookies" class="btn btn-success">Sütik elfogadása</button>
+      <div class="button-placeholder"></div>
+      <button id="decline-cookies" class="btn btn-danger">Sütik elutasítása</button>
+    </div>
+  </div>
+
+  <header class="py-5 text-center text-white hero-section">
+    <div class="container">
+      <h1 class="display-2">Revolusör</h1>
+      <p class="lead">A mobil sörhűtő, ami házhoz hozza a bulit!</p>
+      <nav class="mt-4">
+        <a href="index.html" class="btn btn-outline-light mx-2">Főoldal</a> 
+        <a href="support.html" class="btn btn-outline-light mx-2">Ügyfélszolgálat</a>
+        <a href="purchase.html" class="btn btn-outline-light mx-2">Vásárlás</a>
+      </nav>
+    </div>
+  </header>
+
+
+
+  <main class="container py-5">
+    <div class="row align-items-center mb-5">
+      <div class="col-sm-12 col-xl-6 mb-5 d-flex justify-content-center justify-content-xl-start">
+        <img src="/public/ai-beer-fridge1.avif" height="512" class="img w-100 object-fit-cover rounded-5">
+      </div>
+      <div class="col-sm-12 col-xl-6">
+        <section id="subscription" class="text-start">
+          <h2 class="h4 text-uppercase text-center" style="color: var(--accent-default)"><strong>Válasszon egy előfizetést</strong></h2>
+          <div class="row g-4 py-4">
+            <div class="col-6">
+              <div class="card plan-card h-100">
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold mb-3">25 Sör / Hónap Csomag</h5>
+                  <p class="card-text mb-3">Tökéletes a rendszeres fogyasztáshoz</p>
+                  <div class="price-container mb-3">
+                    <span class="original-price">$50</span>
+                    <span class="current-price">$40</span>
+                  </div>
+                  <div class="savings-badge mb-3">Spórolj $10-t!</div>
+                  <a href="checkout.html" class="btn select-plan-btn" onclick="selectPlanAndRedirect('25beer', 40)">Csomag kiválasztása</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card plan-card featured h-100">
+                <div class="ribbon">Népszerű</div>
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold mb-3">50 Sörös Csomag</h5>
+                  <p class="card-text mb-3">A bulik kedvelőinek</p>
+                  <div class="price-container mb-3">
+                    <span class="original-price">$100</span>
+                    <span class="current-price">$75</span>
+                  </div>
+                  <div class="savings-badge mb-3">Spórolj $25-t!</div>
+                  <a href="checkout.html" class="btn select-plan-btn" onclick="selectPlanAndRedirect('50beer', 75)">Csomag kiválasztása</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section id="praise" class="py-5">
+      <div class="row">
+        <div class="col-sm-12 col-xl-6 mb-5">
+          <h2 class="display-4">Miért a Revolusört?</h2>
+          <p class="lead">Tapasztalja meg a sörszállítás legnagyobb kényelmét.</p>
+          <p>A Revolusörrel közvetlenül az Ön otthonába szállítjuk a sörét, tökéletesen behűtve és fogyasztásra készen.</p>
+          <p>Innovatív kialakításunk és energiahatékony hűtési technológiánk hosszabb ideig tartja frissen a sört. Minden korty a minőség és a kényelem ünnepe!</p>
+          <a href="purchase.html" class="buy-now-btn" style="width: fit-content">Tudj meg többet!</a>
+        </div>
+        <div class="col-sm-12 col-xl-6 mb-5 d-flex justify-content-center justify-content-xl-end">
+          <img src="/public/coldbeer 1.avif" height="512" class="img w-100 object-fit-cover rounded-5">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="p-5 bg-light rounded-xl">
+      <h2 class="display-4 text-center mb-5">Fő Jellemzők</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+
+            
+             
+            <div class="icon-placeholder"><img src="/public/delivery.avif" class="img img-fluid"></div>
+            <h3>Közvetlen Kiszállítás</h3>
+            <p>Egyenesen az ajtódig</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+
+            <div class="icon-placeholder">Cooling Icon</div>
+            <h3>Tökéletes Hőmérséklet</h3>
+            <p>Csúcstechnológiás hűtés</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center">
+
+            <div class="icon-placeholder">Plan Icon</div>
+            <h3>Rugalmas Csomagok</h3>
+            <p>Testreszabhatja igényei szerint</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 text-start">
+          <h5 style="color: var(--accent-default);">Revolusör</h5>
+          <p>A mobil sörhűtő, ami házhoz hozza a bulit!</p>
+        </div>
+        <div class="col-md-4">
+          <h5 style="color: var(--accent-default);">Gyors Linkek</h5>
+          <ul class="list-unstyled d-flex gap-2">
+            <li><a href="index.html" class="text-white text-decoration-none">Főoldal</a></li>
+            <li><a href="support.html" class="text-white text-decoration-none">Ügyfélszolgálat</a></li>
+            <li><a href="purchase.html" class="text-white text-decoration-none">Vásárlás</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-start text-md-end">
+          <h5 style="color: var(--accent-default);">Copyright</h5>
+          <p>&copy; 2025 Revolusör. All rights and lefts reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/cookies.js"></script>
+  <script>
+    function selectPlanAndRedirect(plan, price) {
+      localStorage.setItem('selectedPlan', plan);
+      localStorage.setItem('selectedPrice', price);
+      
+      window.event.preventDefault();
+      window.location.href = 'checkout.html';
+    }
+  </script>
+</body>
+</html>

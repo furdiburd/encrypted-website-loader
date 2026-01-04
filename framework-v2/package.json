@@ -1,0 +1,25 @@
+{
+  "name": "encrypted-website-framework",
+  "version": "2.0.0",
+  "description": "Encrypt websites with remote key server protection and per-function encryption",
+  "main": "encrypt-website.js",
+  "scripts": {
+    "encrypt": "node encrypt-website.js",
+    "server": "node key-server.js",
+    "test": "node encrypt-website.js ../revolusor ../revolusor-encrypted-v2 http://localhost:3001/key"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.23.0",
+    "@babel/parser": "^7.23.0",
+    "@babel/traverse": "^7.23.0",
+    "@babel/types": "^7.23.0"
+  },
+  "keywords": [
+    "encryption",
+    "website",
+    "security",
+    "obfuscation"
+  ],
+  "author": "",
+  "license": "MIT"
+}

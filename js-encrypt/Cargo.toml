@@ -1,0 +1,22 @@
+[workspace]
+members = [".", "server"]
+
+[package]
+name = "js-encrypt"
+version = "1.0.0"
+edition = "2021"
+description = "Encrypt website JavaScript with AES-256-GCM, minimal overhead"
+
+[dependencies]
+aes-gcm = "0.10"
+base64 = "0.21"
+clap = { version = "4", features = ["derive"] }
+rand = "0.8"
+sha2 = "0.10"
+hex = "0.4"
+walkdir = "2"
+regex = "1"
+
+[[bin]]
+name = "js-encrypt"
+path = "src/main.rs"
